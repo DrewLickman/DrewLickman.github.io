@@ -34,6 +34,37 @@ window.PROJECTS = {
             code: 'https://github.com/DrewLickman/Music-Metadata-Macro'
         }
     },
+    fileshrinker: {
+        title: 'FileShrinker',
+        subtitle: 'Compress photos and videos to fit an upload limit without sending files to a server.',
+        problem: 'A video that exceeds a file size limit can take several rounds of trimming and exporting to share.',
+        solution: 'I built a browser editor that lets users pick a target from 1 to 20 MB, crop photos or trim clips, and compress the result on their device.',
+        impact: [
+            'Checks the actual file size before enabling the download.',
+            'Retries oversized videos at a lower bitrate.'
+        ],
+        stack: ['TypeScript', 'React', 'WebAssembly'],
+        role: 'Media editor and compression pipeline development',
+        links: {
+            demo: 'https://fileshrinker.vercel.app/',
+            demoLabel: 'Open App'
+        }
+    },
+    aislepilot: {
+        title: 'AislePilot (Demo)',
+        subtitle: 'Turn a shopping list into a route through the Southaven Walmart.',
+        problem: 'A shopping list written at home can send shoppers back and forth across a large store.',
+        solution: 'I mapped the walkways at the Southaven Walmart and built a demo that matches items to aisles or departments and orders the stops along a route to checkout.',
+        impact: [
+            'Groups items at the same stop so shoppers can collect them together.',
+            'Shows the route on a map or as a list of steps.'
+        ],
+        stack: ['JavaScript', 'Routing', 'Web'],
+        role: 'Store mapping, route planning and interface development',
+        links: {
+            demo: 'https://aislepilot-southaven.vercel.app/'
+        }
+    },
     speed_reader_app: {
         title: 'Speed Reader App',
         subtitle: 'Distraction-free speed reading in the browser.',

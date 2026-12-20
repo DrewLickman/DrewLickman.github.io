@@ -19,7 +19,7 @@ expect(!index.includes('https://github.com/DrewLickman/Bitcoin-Trader'), 'privat
 
 const cardMatches = [...index.matchAll(/data-project-id="([^"]+)"\s+role="button"/g)];
 const projectIds = cardMatches.map((match) => match[1]);
-expect(projectIds.length === 10, `expected 10 project cards, found ${projectIds.length}`);
+expect(projectIds.length === 12, `expected 12 project cards, found ${projectIds.length}`);
 expect(new Set(projectIds).size === projectIds.length, 'project card IDs must be unique');
 
 for (const projectId of projectIds) {

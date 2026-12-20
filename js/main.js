@@ -466,6 +466,8 @@ function initProjectFilter() {
         'career_hq',
         'bitcoin_trader',
         'music_metadata_macro',
+        'fileshrinker',
+        'aislepilot',
         'mtg_deck_analyzer',
         'magical_minigames',
         'code_runner',
@@ -849,7 +851,7 @@ function initProjectModals() {
         const linksHtml =
             links.demo || links.code
                 ? `
-                    ${links.demo ? `<a href="${links.demo}" target="_blank" rel="noopener noreferrer" class="project-link" data-metric="project_demo_click"><i class="fas fa-external-link-alt"></i> Live Demo</a>` : ''}
+                    ${links.demo ? `<a href="${links.demo}" target="_blank" rel="noopener noreferrer" class="project-link" data-metric="project_demo_click"><i class="fas fa-external-link-alt"></i> ${links.demoLabel || 'Live Demo'}</a>` : ''}
                     ${links.code ? `<a href="${links.code}" target="_blank" rel="noopener noreferrer" class="project-link" data-metric="project_code_click"><i class="fab fa-github"></i> View Code</a>` : ''}
                   `
                 : linksHtmlFallback || '';

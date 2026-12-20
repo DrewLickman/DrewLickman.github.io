@@ -35,6 +35,8 @@ His strongest fit is with teams that value practical delivery, curiosity, clear 
 
 ## Selected work
 
+- [FileShrinker](https://fileshrinker.vercel.app/): Compress photos and videos to fit an upload limit without sending files to a server.
+- [AislePilot (Demo)](https://aislepilot-southaven.vercel.app/): Turn a shopping list into a route through the Southaven Walmart.
 - [MTG Deck Analyzer](https://mtg-deck-analyzer-magicalmongoose.vercel.app/): A Next.js and React application for analyzing Commander decklists, mana curves, synergy clusters, and upgrade opportunities.
 - [NLP Pipeline Project](https://github.com/DrewLickman/NLP/tree/main/Projects/Project_7_Pipelines): A Python natural-language-processing pipeline for text preprocessing and analysis.
 - [N-Gram Language Model](https://github.com/DrewLickman/NLP/tree/main/Projects/Project_2_N-gram_Text_Generator): A Python and NLTK text-generation project.
